@@ -1,0 +1,44 @@
+node_modules
+.next
+data/*.db*
+.env.local
+data/tmp
+data/backups
+data/logs
+.DS_Store
+tsconfig.tsbuildinfo
+
+# Herramientas internas usadas para cargar datos de una instalación concreta
+# (rutas y asignaturas de una persona/universidad); no hacen falta para una
+# instalación nueva.
+scripts/import-temario.ts
+scripts/import-uacloud.ts
+scripts/import-uacloud-new.ts
+scripts/import-materials.ts
+scripts/import-programas.ts
+scripts/cambios-diff.ts
+scripts/cambios-import.ts
+scripts/cambios-materials.ts
+scripts/cambios-notas.ts
+scripts/cambios-state.ts
+scripts/notion-archive-empty.ts
+scripts/notion-audit.ts
+scripts/notion-check-ann.ts
+scripts/notion-dbs.ts
+scripts/plan-mates-micro.ts
+scripts/temario-mates-39.ts
+
+# Documentos personales de una asignatura concreta subidos a mano
+public/docs/*
+!public/docs/.gitkeep
+
+# Copias de seguridad de ediciones anteriores
+*.bak
+*.bak-*
+
+# Datos y apuntes personales (la app crea su propia base de datos vacía al arrancar)
+data/*
+!data/.gitkeep
+
+# Herramienta de Claude Code usada para importar datos de UACloud de una persona concreta
+.claude/
